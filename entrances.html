@@ -15,10 +15,47 @@
       margin-top: 24px;
     }
     .portal-card {
+      position: relative;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
       min-height: 230px;
+      padding-top: 44px;
+    }
+    .portal-status-badge {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      line-height: 1.2;
+    }
+    .portal-status-badge.is-active {
+      color: #065f46;
+      background-color: #d1fae5;
+      border: 1px solid #6ee7b7;
+    }
+    .portal-status-badge.is-active .status-dot {
+      background-color: #10b981;
+    }
+    .portal-status-badge.is-closed {
+      color: #475569;
+      background-color: #f1f5f9;
+      border: 1px solid #cbd5e1;
+    }
+    .portal-status-badge.is-closed .status-dot {
+      background-color: #94a3b8;
+    }
+    .status-dot {
+      display: inline-block;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
     }
     .portal-header {
       display: flex;
@@ -68,6 +105,7 @@
       <div class="portal-grid">
         <!-- 入口 1: 客製化 DBMS 後台 -->
         <article class="card portal-card">
+          <span class="portal-status-badge is-closed"><span class="status-dot"></span>專案結束-關閉</span>
           <div>
             <div class="portal-header">
               <div class="portal-icon"><i class="fas fa-database"></i></div>
@@ -98,36 +136,10 @@
           </div>
         </article>
 
-        <!-- 入口 2: Search API & Swagger Docs -->
-        <article class="card portal-card">
-          <div>
-            <div class="portal-header">
-              <div class="portal-icon"><i class="fas fa-bolt"></i></div>
-              <div>
-                <h3 style="margin: 0 0 4px 0; font-size: 1.25rem;">Hybrid Search API</h3>
-                <span class="meta-text" style="font-size: 12px;"><span class="portal-status"></span>RESTful Microservice</span>
-              </div>
-            </div>
-            <p style="color: var(--muted); font-size: 0.95rem; margin: 0 0 14px 0;">
-              非同步混合檢索後端服務，負責多向量解耦召回、軟性降級加權演算法與 OpenAPI 文件互動測試。
-            </p>
-            <div class="badges">
-              <span class="badge">FastAPI Docs</span>
-              <span class="badge">Qdrant</span>
-              <span class="badge">BGE-M3</span>
-            </div>
-          </div>
-          <div class="project-links" style="margin-top: 20px;">
-            <a href="https://youtu.be/QhcSO8ZEuds" target="_blank" class="btn btn-primary">
-              <i class="fas fa-play-circle"></i> 服務示範
-            </a>
-            <a href="https://github.com/shawnhuang125/Search_API" target="_blank" class="btn btn-outline">
-              <i class="fab fa-github"></i> Code
-            </a>
-          </div>
-        </article>
 
+        <!-- 入口 3: Donutes 點餐系統 -->
         <article class="card portal-card">
+          <span class="portal-status-badge is-active"><span class="status-dot"></span>專案進行中-啟用</span>
           <div>
             <div class="portal-header">
               <div class="portal-icon"><i class="fas fa-utensils"></i></div>
@@ -156,112 +168,9 @@
           </div>
         </article>
 
-        <!-- 入口 3: 語意標註輔助工具 (GUI Tool) -->
-        <article class="card portal-card">
-          <div>
-            <div class="portal-header">
-              <div class="portal-icon"><i class="fas fa-tags"></i></div>
-              <div>
-                <h3 style="margin: 0 0 4px 0; font-size: 1.25rem;">Review Labeling Tool</h3>
-                <span class="meta-text" style="font-size: 12px;"><span class="portal-status"></span>Desktop Application</span>
-              </div>
-            </div>
-            <p style="color: var(--muted); font-size: 0.95rem; margin: 0 0 14px 0;">
-              Python 桌面端評論標記小幫手，提供人機協同 (HITL) 標記工作流，支援批次特徵分類與品質檢核。
-            </p>
-            <div class="badges">
-              <span class="badge">Python</span>
-              <span class="badge">Tkinter</span>
-              <span class="badge">HITL</span>
-            </div>
-          </div>
-          <div class="project-links" style="margin-top: 20px;">
-            <a href="https://github.com/shawnhuang125/Data_Labeling_Assistant" target="_blank" class="btn btn-primary">
-              <i class="fab fa-github"></i> 開源專案
-            </a>
-          </div>
-        </article>
 
-        <!-- 入口 4: HROUTE 網路核心實作 -->
-        <article class="card portal-card">
-          <div>
-            <div class="portal-header">
-              <div class="portal-icon"><i class="fas fa-network-wired"></i></div>
-              <div>
-                <h3 style="margin: 0 0 4px 0; font-size: 1.25rem;">HROUTE Network Framework</h3>
-                <span class="meta-text" style="font-size: 12px;"><span class="portal-status"></span>Linux Kernel / System</span>
-              </div>
-            </div>
-            <p style="color: var(--muted); font-size: 0.95rem; margin: 0 0 14px 0;">
-              獨立研發之輕量化 Linux 路由核心，支援原生 DHCP 伺服器排程分配、封包轉發與 NAT 轉換。
-            </p>
-            <div class="badges">
-              <span class="badge">C Language</span>
-              <span class="badge">Linux Raw Socket</span>
-              <span class="badge">DHCP</span>
-            </div>
-          </div>
-          <div class="project-links" style="margin-top: 20px;">
-            <a href="https://www.youtube.com/watch?v=f66AXxM5Rpo" target="_blank" class="btn btn-primary">
-              <i class="fas fa-play"></i> 運作示範
-            </a>
-            <a href="https://github.com/shawnhuang125/router" target="_blank" class="btn btn-outline">
-              <i class="fab fa-github"></i> Code
-            </a>
-          </div>
-        </article>
 
-        <!-- 入口 5: Business API (二次搜尋模組) -->
-        <article class="card portal-card">
-          <div>
-            <div class="portal-header">
-              <div class="portal-icon"><i class="fas fa-store"></i></div>
-              <div>
-                <h3 style="margin: 0 0 4px 0; font-size: 1.25rem;">Business Search Microservice</h3>
-                <span class="meta-text" style="font-size: 12px;"><span class="portal-status"></span>Backend Service</span>
-              </div>
-            </div>
-            <p style="color: var(--muted); font-size: 0.95rem; margin: 0 0 14px 0;">
-              提供前端二次檢索店家細節資訊的專用微服務，優化下游 LLM 生成時之 Token 消耗與快取負載。
-            </p>
-            <div class="badges">
-              <span class="badge">SQLAlchemy</span>
-              <span class="badge">Redis Cache</span>
-              <span class="badge">Token Optimizer</span>
-            </div>
-          </div>
-          <div class="project-links" style="margin-top: 20px;">
-            <a href="https://github.com/shawnhuang125/business_api" target="_blank" class="btn btn-primary">
-              <i class="fab fa-github"></i> Repository
-            </a>
-          </div>
-        </article>
 
-        <!-- 入口 6: 自動化 ETL 資料管線模組 -->
-        <article class="card portal-card">
-          <div>
-            <div class="portal-header">
-              <div class="portal-icon"><i class="fas fa-cogs"></i></div>
-              <div>
-                <h3 style="margin: 0 0 4px 0; font-size: 1.25rem;">Data Cleansing & ETL Pipeline</h3>
-                <span class="meta-text" style="font-size: 12px;"><span class="portal-status"></span>Automation Workflow</span>
-              </div>
-            </div>
-            <p style="color: var(--muted); font-size: 0.95rem; margin: 0 0 14px 0;">
-              店家批次自動化清洗、特徵嵌入計算管線，支援店家資料之 CRUD 生命週期即時維護。
-            </p>
-            <div class="badges">
-              <span class="badge">Python ETL</span>
-              <span class="badge">Google Places API</span>
-              <span class="badge">Data Integrity</span>
-            </div>
-          </div>
-          <div class="project-links" style="margin-top: 20px;">
-            <a href="https://github.com/shawnhuang125/Graduation-Project" target="_blank" class="btn btn-primary">
-              <i class="fab fa-github"></i> Pipeline Code
-            </a>
-          </div>
-        </article>
       </div>
     </section>
   </main>
