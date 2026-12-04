@@ -56,8 +56,11 @@
           <li>
             <details class="exp-collapse">
               <summary class="exp-summary">
-                <strong>2026-10 - Present</strong>
-                <h3>論文第一作者 | 基於向量邏輯閥與查詢優化之餐飲資訊語意召回機制研究</h3>
+                <div style="display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 6px;">
+                  <strong style="margin: 0;">2026-10 - Present</strong>
+                  <span class="role-tag"><i class="fas fa-user-tag"></i> 論文第一作者</span>
+                </div>
+                <h3>基於向量邏輯閥與查詢優化之餐飲資訊語意召回機制研究</h3>
                 <p class="exp-brief">針對異質資料庫混合檢索中的「語意稀釋」與「零檢索盲區」問題，提出多命名向量子空間重構與適應性向量邏輯閥（Adaptive Vector Logical Threshold Gates）機制，透過 1 至 4 維消融實驗實證系統在維持 Precision@K 100% 下之召回率突破。</p>
               </summary>
               <ul class="detail-list">
@@ -92,13 +95,14 @@
           <li>
             <details class="exp-collapse">
               <summary class="exp-summary">
-                <div style="display: flex; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 6px;">
+                <div style="display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 6px;">
                   <strong style="margin: 0;">2025-01 - 2026-10</strong>
+                  <span class="role-tag"><i class="fas fa-user-tag"></i> 專題組長 &amp; 系統架構開發</span>
                   <div class="award-tag">
                     <i class="fas fa-trophy" style="color: #d97706;"></i> 2026 萬潤盃 大專 AI 應用組 佳作獎
                   </div>
                 </div>
-                <h3>專題組長 &amp; 系統架構開發 | 基於RAG架構之個人化AI美食推薦對話系統</h3>
+                <h3>基於RAG架構之個人化AI美食推薦對話系統</h3>
                 <p class="exp-brief">主導 4 人團隊研發二階段非同步檢索推薦系統，涵蓋自動化資料管線、DBMS 後台工具、微服務規格交付與向量幾何重排演算法。</p>
               </summary>
               <ul class="detail-list">
@@ -147,7 +151,7 @@
                 <li>▹ <strong>混合式檢索與重排系統架構 (Hybrid Search &amp; RAG System)：</strong>
                   <ul>
                     <li><strong>二階段檢索管線架構 (Two-Stage Pipeline)：</strong>
-                      以 Python 3.12 (FastAPI/ASGI) 與 Docker-Compose 構建高效非同步微服務；設計「先過濾後檢索 (Filtering then Retrieval)」架構，以 <strong>aiomysql</strong> 進行 RDBMS 剛性條件預篩選（時空距離、營業狀態、設施），大幅收斂檢索空間並提升 99% 以上之計算吞吐量。
+                      以 Python 3.12 (FastAPI/ASGI) 與 Docker-Compose 構建高效非線性非同步微服務；設計「先過濾後檢索 (Filtering then Retrieval)」架構，以 <strong>aiomysql</strong> 進行 RDBMS 剛性條件預篩選（時空距離、營業狀態、設施），大幅收斂檢索空間並提升 99% 以上之計算吞吐量。
                     </li>
                     <li><strong>多通路語意召回與多維向量解耦 (Multi-path Vector Retrieval)：</strong>
                       採用 <strong>BGE-M3</strong> 嵌入模型與 <strong>Qdrant</strong> 向量資料庫，將菜系、食物品類、口味與服務標籤拆解為獨立二維特徵向量陣列，杜絕單一字串查詢引起的注意力稀釋（Attention Dilution）與語意空間塌陷；導入靜態門檻（0.68）實施軟性局部屏蔽（Soft Masking），徹底過濾底噪語意污染。
@@ -167,8 +171,11 @@
           <li>
             <details class="exp-collapse">
               <summary class="exp-summary">
-                <strong>2025-07 – 2025-08</strong>
-                <h3>軟體測試工程師實習生 | 森淨科技</h3>
+                <div style="display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 6px;">
+                  <strong style="margin: 0;">2025-07 – 2025-08</strong>
+                  <span class="role-tag"><i class="fas fa-briefcase"></i> 軟體測試工程師實習生</span>
+                </div>
+                <h3>森淨科技</h3>
                 <p class="exp-brief">執行 Web 與 API 自動化/手動測試，撰寫品質檢驗報告並協同工程團隊定位 Defect。</p>
               </summary>
               <ul class="detail-list">
@@ -181,8 +188,11 @@
           <li>
             <details class="exp-collapse">
               <summary class="exp-summary">
-                <strong>2024-02 – 2025-02</strong>
-                <h3>CTF 平台運維人員 | 資通安全實務人才培育計畫</h3>
+                <div style="display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 6px;">
+                  <strong style="margin: 0;">2024-02 – 2025-02</strong>
+                  <span class="role-tag"><i class="fas fa-server"></i> CTF 平台運維人員</span>
+                </div>
+                <h3>資通安全實務人才培育計畫</h3>
                 <p class="exp-brief">維護機房 XCP-ng 虛擬化叢集與網路架構，運用 Docker 快速封裝部署資安競賽環境。</p>
               </summary>
               <ul class="detail-list">
@@ -201,7 +211,7 @@
         </div>
       </div>
     </section>
-
+    
     <section id="cert-heading">
       <h2>Certification</h2>
       <div class="card">
